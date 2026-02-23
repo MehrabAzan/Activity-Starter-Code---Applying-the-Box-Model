@@ -1,0 +1,51 @@
+html, body {
+    height: 100%;
+    width: 100%;
+  }
+
+  h1 {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  }
+
+  h2 {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  }
+
+  h3 {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  }
+
+  p {
+    font-style: italic;
+  }
+
+  button {
+    background-color: transparent;
+  }
+
+  .header {
+    padding: 100px;
+    margin: 10px;
+    text-align: center;
+    margin-bottom: 75px;
+  }
+
+  #header-img {
+    margin: 10px;
+  }
+
+  .header-button {
+    background-color: blue;
+    text-align: center;
+    font-size: medium;
+    color: white;
+    cursor: pointer;
+  }
+
+  #header-left {
+    width: 75%;
+  }
+
+  #header-right {
+    width: 25%;
+  }
